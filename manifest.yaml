@@ -1,0 +1,8 @@
+# Component manifest — machine-readable identity (role lives HERE, not in the name).
+name: sciqnt-aggregator
+import: sq_aggregator
+repo: sciqnt/sq-aggregator
+role: aggregation-layer
+depends_on: [sciqnt-analytics, sciqnt-fx, sciqnt-schema]
+published_from: sciqnt/sciqnt   # virtual-monorepo source of truth (transition)
+license: MIT
